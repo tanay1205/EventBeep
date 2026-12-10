@@ -5,4 +5,5 @@ Run the tests: `pip install pytest && pytest -q`. Three tests fail today. See `I
 
 ## API
 `python app.py` then open `http://localhost:8000/jobs?city=Pune&q=analyst`.
+Open `http://localhost:8000/` for the mobile page (city filter + search).
 Params: `city`, `q` (title contains), `fresher_only` (default `true`). Returns JSON, newest first.
